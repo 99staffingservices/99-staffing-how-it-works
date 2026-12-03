@@ -15,7 +15,7 @@ This repository explains, in plain language, the tools 99 Staffing Services uses
 5. [What it is built with](#what-it-is-built-with)
 6. [Safety rules built into the system](#safety-rules-built-into-the-system)
 7. [What a candidate can and cannot see](#what-a-candidate-can-and-cannot-see)
-8. [Where things stand](#where-things-stand)
+8. [Where things stand](#where-things-stand) (and the roadmap)
 9. [More detail](#more-detail)
 
 ---
@@ -121,13 +121,17 @@ Read more: [docs/safety-and-privacy.md](docs/safety-and-privacy.md)
 
 ## Where things stand
 
-**Phase 1 (now, December 2026): testing with one candidate.**
+**Phase 1 (now, December 2026): build everything and test with one candidate.**
 
 - Outreach tool: built and running in test mode.
-- Portal: live at https://99s-dashboard.vercel.app. Candidate login emails are in test mode.
-- Employer and executive search packages: to be added.
+- Candidate portal: live at https://99s-dashboard.vercel.app. Candidate login emails are in test mode.
+- Employer side: being added. Employers post their requirements and, once terms are agreed, receive shortlisted candidate profiles in small batches. A candidate's profile is only shared with their consent.
 
-**Phase 2 (after phase 1 is finished):** more candidates and more mailboxes.
+**Phase 2: real candidates, candidate packages and manual applications.** Each candidate's plan covers a set number of applications, with warnings before it runs out. Applications our team sends by other routes (for example a referral) are logged too, and CVs shared that way are view only.
+
+**Phase 3:** day to day running and maintenance.
+
+Full roadmap: [docs/roadmap.md](docs/roadmap.md)
 
 ## More detail
 
@@ -136,6 +140,7 @@ Read more: [docs/safety-and-privacy.md](docs/safety-and-privacy.md)
 - [How it is built](docs/how-it-is-built.md)
 - [Safety and privacy](docs/safety-and-privacy.md)
 - [Questions and answers](docs/faq.md)
+- [Roadmap](docs/roadmap.md)
 
 ---
 
